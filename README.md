@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-mail-merge — One sheet, one template — a personalised message prepared for every row and handed to you to send." width="100%">
+  <img src="assets/readme/card.svg" alt="app-mail-merge: One sheet, one template - a personalised message prepared for every row and handed to you to send." width="100%">
 </p>
 <!-- visual:end -->
 
